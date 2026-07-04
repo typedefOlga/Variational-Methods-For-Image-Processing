@@ -1,0 +1,5 @@
+astranaut 0.6 0.5 15 2 12
+coffee 0.3 0.1 5 -2 12
+coins 0.02 0.2 2 1 10
+microarray 0.01 7 15 -2 15
+nucleus 0.3 7 2 5 20
